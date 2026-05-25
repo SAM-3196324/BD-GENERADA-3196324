@@ -1,0 +1,134 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\3DS\\PROF ARCI\\PRACTICA 6\\BD_GENERADA_3196324\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AE29A6A3-A3EE-4A14-8858-66591A73A240}|BD_GENERADA_3196324\\BD_GENERADA_3196324.csproj|E:\\3DS\\PROF ARCI\\PRACTICA 6\\BD_GENERADA_3196324\\bd_generada_3196324\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE29A6A3-A3EE-4A14-8858-66591A73A240}|BD_GENERADA_3196324\\BD_GENERADA_3196324.csproj|solutionrelative:bd_generada_3196324\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE29A6A3-A3EE-4A14-8858-66591A73A240}|BD_GENERADA_3196324\\BD_GENERADA_3196324.csproj|E:\\3DS\\PROF ARCI\\PRACTICA 6\\BD_GENERADA_3196324\\bd_generada_3196324\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE29A6A3-A3EE-4A14-8858-66591A73A240}|BD_GENERADA_3196324\\BD_GENERADA_3196324.csproj|solutionrelative:bd_generada_3196324\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE29A6A3-A3EE-4A14-8858-66591A73A240}|BD_GENERADA_3196324\\BD_GENERADA_3196324.csproj|e:\\3ds\\prof arci\\practica 6\\bd_generada_3196324\\bd_generada_3196324\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE29A6A3-A3EE-4A14-8858-66591A73A240}|BD_GENERADA_3196324\\BD_GENERADA_3196324.csproj|solutionrelative:bd_generada_3196324\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE29A6A3-A3EE-4A14-8858-66591A73A240}|BD_GENERADA_3196324\\BD_GENERADA_3196324.csproj|E:\\3DS\\PROF ARCI\\PRACTICA 6\\BD_GENERADA_3196324\\bd_generada_3196324\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE29A6A3-A3EE-4A14-8858-66591A73A240}|BD_GENERADA_3196324\\BD_GENERADA_3196324.csproj|solutionrelative:bd_generada_3196324\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE29A6A3-A3EE-4A14-8858-66591A73A240}|BD_GENERADA_3196324\\BD_GENERADA_3196324.csproj|E:\\3DS\\PROF ARCI\\PRACTICA 6\\BD_GENERADA_3196324\\bd_generada_3196324\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE29A6A3-A3EE-4A14-8858-66591A73A240}|BD_GENERADA_3196324\\BD_GENERADA_3196324.csproj|solutionrelative:bd_generada_3196324\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE29A6A3-A3EE-4A14-8858-66591A73A240}|BD_GENERADA_3196324\\BD_GENERADA_3196324.csproj|E:\\3DS\\PROF ARCI\\PRACTICA 6\\BD_GENERADA_3196324\\bd_generada_3196324\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE29A6A3-A3EE-4A14-8858-66591A73A240}|BD_GENERADA_3196324\\BD_GENERADA_3196324.csproj|solutionrelative:bd_generada_3196324\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE29A6A3-A3EE-4A14-8858-66591A73A240}|BD_GENERADA_3196324\\BD_GENERADA_3196324.csproj|E:\\3DS\\PROF ARCI\\PRACTICA 6\\BD_GENERADA_3196324\\bd_generada_3196324\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE29A6A3-A3EE-4A14-8858-66591A73A240}|BD_GENERADA_3196324\\BD_GENERADA_3196324.csproj|solutionrelative:bd_generada_3196324\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "E:\\3DS\\PROF ARCI\\PRACTICA 6\\BD_GENERADA_3196324\\BD_GENERADA_3196324\\Form1.cs",
+              "RelativeDocumentMoniker": "BD_GENERADA_3196324\\Form1.cs",
+              "ToolTip": "E:\\3DS\\PROF ARCI\\PRACTICA 6\\BD_GENERADA_3196324\\BD_GENERADA_3196324\\Form1.cs",
+              "RelativeToolTip": "BD_GENERADA_3196324\\Form1.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAgwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T16:07:32.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "E:\\3DS\\PROF ARCI\\PRACTICA 6\\BD_GENERADA_3196324\\BD_GENERADA_3196324\\Form2.cs",
+              "RelativeDocumentMoniker": "BD_GENERADA_3196324\\Form2.cs",
+              "ToolTip": "E:\\3DS\\PROF ARCI\\PRACTICA 6\\BD_GENERADA_3196324\\BD_GENERADA_3196324\\Form2.cs",
+              "RelativeToolTip": "BD_GENERADA_3196324\\Form2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T16:07:16.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form3.cs",
+              "DocumentMoniker": "E:\\3DS\\PROF ARCI\\PRACTICA 6\\BD_GENERADA_3196324\\BD_GENERADA_3196324\\Form3.cs",
+              "RelativeDocumentMoniker": "BD_GENERADA_3196324\\Form3.cs",
+              "ToolTip": "E:\\3DS\\PROF ARCI\\PRACTICA 6\\BD_GENERADA_3196324\\BD_GENERADA_3196324\\Form3.cs",
+              "RelativeToolTip": "BD_GENERADA_3196324\\Form3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T16:07:11.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form4.cs",
+              "DocumentMoniker": "E:\\3DS\\PROF ARCI\\PRACTICA 6\\BD_GENERADA_3196324\\BD_GENERADA_3196324\\Form4.cs",
+              "RelativeDocumentMoniker": "BD_GENERADA_3196324\\Form4.cs",
+              "ToolTip": "E:\\3DS\\PROF ARCI\\PRACTICA 6\\BD_GENERADA_3196324\\BD_GENERADA_3196324\\Form4.cs",
+              "RelativeToolTip": "BD_GENERADA_3196324\\Form4.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T16:07:07.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form4.cs [Dise\u00F1o]",
+              "DocumentMoniker": "E:\\3DS\\PROF ARCI\\PRACTICA 6\\BD_GENERADA_3196324\\BD_GENERADA_3196324\\Form4.cs",
+              "RelativeDocumentMoniker": "BD_GENERADA_3196324\\Form4.cs",
+              "ToolTip": "E:\\3DS\\PROF ARCI\\PRACTICA 6\\BD_GENERADA_3196324\\BD_GENERADA_3196324\\Form4.cs [Dise\u00F1o]",
+              "RelativeToolTip": "BD_GENERADA_3196324\\Form4.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T00:21:58.25Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form3.cs [Dise\u00F1o]",
+              "DocumentMoniker": "E:\\3DS\\PROF ARCI\\PRACTICA 6\\BD_GENERADA_3196324\\BD_GENERADA_3196324\\Form3.cs",
+              "RelativeDocumentMoniker": "BD_GENERADA_3196324\\Form3.cs",
+              "ToolTip": "E:\\3DS\\PROF ARCI\\PRACTICA 6\\BD_GENERADA_3196324\\BD_GENERADA_3196324\\Form3.cs [Dise\u00F1o]",
+              "RelativeToolTip": "BD_GENERADA_3196324\\Form3.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T04:44:15.148Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "E:\\3DS\\PROF ARCI\\PRACTICA 6\\BD_GENERADA_3196324\\BD_GENERADA_3196324\\Form1.cs",
+              "RelativeDocumentMoniker": "BD_GENERADA_3196324\\Form1.cs",
+              "ToolTip": "E:\\3DS\\PROF ARCI\\PRACTICA 6\\BD_GENERADA_3196324_MODIFICADO\\BD_GENERADA_3196324\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\BD_GENERADA_3196324_MODIFICADO\\BD_GENERADA_3196324\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T03:49:54.831Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

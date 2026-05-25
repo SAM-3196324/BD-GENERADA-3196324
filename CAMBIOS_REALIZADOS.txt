@@ -1,0 +1,36 @@
+Cambios realizados en la copia modificada
+
+1. Form1.cs
+- Se corrigio la creacion de CLIENTES agregando la coma antes del constraint.
+- Se agrego la creacion de la tabla LIBROS.
+- Se agrego id_Libro a la tabla PEDIDOS.
+- Se agrego la llave foranea FK_Libro.
+- El orden de creacion ahora es: base de datos, CLIENTES, LIBROS, PEDIDOS.
+
+2. Form4.cs
+- El boton INGRESAR de Libros ya no usa Autor ni Editorial.
+- El INSERT ahora usa solamente la columna real NombreLibro.
+- No se inserta id_Libro manualmente porque es IDENTITY.
+- El boton LIMPIAR ya solo limpia txtIdLibro y txtTitulo.
+
+3. Form4.Designer.cs
+- Los campos visuales txtAutor, txtEditorial y sus etiquetas quedaron ocultos para que el formulario coincida con la tabla LIBROS.
+
+4. Form3.cs
+- El boton INGRESAR de Pedidos ahora inserta id_Cliente, id_Libro, CantidadPedido y FechaPedido.
+- Se agregaron validaciones para id_Cliente e id_Libro.
+- Se agrego cierre seguro de la conexion en finally.
+
+5. Form3.Designer.cs
+- Se agrego el TextBox txtIdLibroPedido.
+- Se agrego la etiqueta ID LIBRO.
+- Se reacomodaron Cantidad y Fecha para dejar espacio al nuevo campo.
+
+6. Manual y reparacion
+- Se agrego MANUAL_DE_USO.txt con el orden correcto para usar los formularios.
+- Se agrego REPARAR_DB_Avanzada.sql para crear tablas faltantes si la base ya existia.
+- Se reforzo Form1.cs para crear DB_Avanzada y tablas faltantes sin fallar si la base ya existe.
+
+Verificacion
+- Se ejecuto: dotnet build BD_GENERADA_3196324.slnx
+- Resultado: compilacion correcta, 0 errores.

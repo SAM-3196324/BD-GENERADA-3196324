@@ -1,0 +1,73 @@
+MANUAL DE USO - SISTEMA DE MANTENIMIENTO
+
+Problema de la captura
+El mensaje "El nombre de objeto 'LIBROS' no es valido" significa que SQL Server no encuentra la tabla LIBROS dentro de la base de datos DB_Avanzada.
+
+La causa mas comun es esta:
+1. Primero se ejecuto una version anterior del programa.
+2. Esa version creo DB_Avanzada solo con CLIENTES y PEDIDOS.
+3. Despues se abrio el formulario de Libros e intento insertar en LIBROS.
+4. Como la tabla LIBROS no existia todavia, SQL Server mostro el error.
+
+Orden correcto de acciones en el programa
+
+1. Abrir el formulario principal.
+2. Presionar GENERAR BASE DE DATOS.
+   - Esto crea DB_Avanzada si no existe.
+   - Crea CLIENTES si no existe.
+   - Crea LIBROS si no existe.
+   - Crea PEDIDOS si no existe.
+   - Si PEDIDOS ya existia sin id_Libro, agrega esa columna.
+
+3. Entrar al formulario CLIENTES.
+   - Agregar primero los clientes.
+   - Ejemplo:
+     NombreCliente: Juan Perez
+   - No se ingresa manualmente id_Cliente porque es IDENTITY.
+
+4. Volver al menu principal.
+
+5. Entrar al formulario LIBROS.
+   - Agregar los libros.
+   - En el campo TITULO escribir el nombre del libro.
+   - Ejemplo:
+     TITULO: NARNIA
+   - El campo ID LIBRO no es necesario para ingresar un libro nuevo.
+   - id_Libro lo genera SQL Server automaticamente porque es IDENTITY.
+   - El campo ID LIBRO se usa principalmente para eliminar o buscar por ID.
+
+6. Volver al menu principal.
+
+7. Entrar al formulario PEDIDOS.
+   - Seleccionar o escribir el ID CLIENTE.
+   - Escribir el ID LIBRO.
+   - Escribir la cantidad.
+   - Seleccionar la fecha.
+   - Presionar INGRESAR.
+
+Ejemplo de pedido correcto
+ID CLIENTE: 1
+ID LIBRO: 1
+CANTIDAD DE LIBROS: 2
+FECHA: la fecha seleccionada
+
+Notas importantes
+
+1. No puedes ingresar pedidos antes de tener clientes y libros.
+   PEDIDOS depende de CLIENTES y LIBROS por llaves foraneas.
+
+2. Si vas a probar desde cero y no necesitas datos anteriores, lo mas limpio es eliminar DB_Avanzada desde SQL Server Management Studio y luego presionar GENERAR BASE DE DATOS otra vez.
+
+3. Si quieres conservar la base existente, con esta version corregida presiona GENERAR BASE DE DATOS una vez antes de usar Libros o Pedidos. Eso creara la tabla LIBROS faltante.
+
+4. Para agregar un libro, no escribas nada obligatorio en ID LIBRO. Solo escribe TITULO y presiona INGRESAR.
+
+5. Si aparece un error de llave foranea en PEDIDOS, significa que el ID CLIENTE o el ID LIBRO escrito no existe en sus respectivas tablas.
+
+Orden recomendado para pruebas
+
+1. GENERAR BASE DE DATOS.
+2. Agregar cliente.
+3. Agregar libro.
+4. Agregar pedido usando los ID existentes.
+
